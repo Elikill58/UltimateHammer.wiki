@@ -17,3 +17,5 @@ No dependency are required.
 # Links
 
 - Check [[Configuration]] if you are looking for config options
+- Read [[Commands]] to all available commands
+- If you need something, or have bugs, you can check create an [issue](https://github.com/Elikill58/UltimateHammer/issues).
