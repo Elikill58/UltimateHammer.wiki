@@ -47,7 +47,7 @@ To change the item, you can use:
 
 When receiving the item, you can send a message with `message: "&eThis is the item <my item>"`
 
-You can require specific permission to make the item works with `permission: "my.permission"`
+For the give permission, use `permission: "my.permission"`. If empty, everyone can use `/uh <item>` command.
 
 ## Final item example
 
