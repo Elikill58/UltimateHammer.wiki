@@ -42,6 +42,7 @@ To change the item, you can use:
 | `enchant` | Use enchants from [here](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/enchantments/Enchantment.html). For levels, use `"ENCHANT:lvl"` | Optional |
 | `flags` | Use flags from [here](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/inventory/ItemFlag.html) | Optional |
 | `unbreakable` | Set the item unbreakable | Optional. Default: false |
+| `renameble` | Prevent item to be renamed | Optional. Default: true |
 
 ## Options for item management
 
